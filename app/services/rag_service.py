@@ -2,7 +2,6 @@
 and trending tracks to enrich LLM prompts.
 """
 
-import json
 import logging
 from typing import Any, Dict, List
 
